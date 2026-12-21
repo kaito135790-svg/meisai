@@ -1,0 +1,27 @@
+{
+  "name": "委託料明細",
+  "short_name": "委託料明細",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141518",
+  "theme_color": "#c8383a",
+  "icons": [
+    {
+      "src": "https://kaito135790-svg.github.io/kosu/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://kaito135790-svg.github.io/kosu/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "https://kaito135790-svg.github.io/kosu/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
